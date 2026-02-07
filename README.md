@@ -2,6 +2,9 @@
 
 This repository provides instructions and configuration for flashing **Tasmota** firmware onto the **Tata Power ez Home 16A Smart Switch**.
 
+<img width="489" height="416" alt="image" src="https://github.com/user-attachments/assets/49484a3b-3899-406c-bcdd-64793aaaa61b" />
+
+
 ---
 
 ### Hardware Preparation
@@ -10,6 +13,9 @@ To flash the device, you need to open the casing to access the PCB. You will fin
 
 > [!TIP]
 > The pin holes are extremely small. A helpful trick is to use individual strands from a **LAN (Ethernet) cable** to bridge the connection to your breadboard or FTDI programmer.
+
+<img width="1440" height="1918" alt="image" src="https://github.com/user-attachments/assets/2c63eeaa-2578-44b7-a5d3-7049481f1035" />
+
 
 #### Pinout & Wiring
 
